@@ -6,7 +6,7 @@ services:
     restart: unless-stopped
     networks:
       - app-network
-    command: npm run start:prod
+    command: ["sh", "-c", "cp -a /home/node/app/client/dist/. /home/node/app/web-root/ && npm run start:prod"]
     build:
       target: prod
       context: .
@@ -16,7 +16,7 @@ services:
     volumes:
       - .:/home/node/app/api
       - /home/node/app/api/node_modules
-      - web-root:/home/node/app/client/dist
+      - web-root:/home/node/app/web-root
     environment:
       NODE_ENV: production
       DB_HOST: host.docker.internal

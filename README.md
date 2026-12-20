@@ -83,10 +83,7 @@ server {
 0. Run `sudo make stop` to take the application down.
 0. Undo changes to `nginx.conf` to run on HTTPS.
 0. Run `sudo make deploy` again to deploy the application with SSL.
-0. Sometimes, in order to pick up front-end changes, the web-root volume need to be deleted:
-```bash
-docker volume rm alexpeppernet_web-root
-```
+The API container copies the newly built client files into the `web-root` volume when it starts, so front-end changes are picked up on redeploy without removing the volume.
 
 ## Automate certificate renewal
 1. `sudo crontab -e`
@@ -94,5 +91,4 @@ docker volume rm alexpeppernet_web-root
 > `0 12 * * * /home/alex/alexpepper.net/ssl-renew.sh >> /var/log/cron.log 2>&1`
 3. To test, replace `0 12` with `*/5 *`, and add `--dry-run` to ssl-renew.sh. After five minutes, check cron.log to confirm whether the renewal request has succeeded:
 > `tail -f /var/log/cron.log`
-
 
