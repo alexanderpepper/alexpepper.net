@@ -12,117 +12,6 @@
       <div>Software engineer with a strong background in object-oriented design, relational databases, application security, and mobile and web app development. Experienced in providing estimates, planning architecture, test-driven development, source control, conducting code reviews, and iterative development. Particularly interested in UI/UX and building with emergent mobile and web technologies.</div>
     </div>
   </div>
-  <div class="links">
-    <h2 class="left-side">Links</h2>
-    <div class="right-side">
-      <div>
-        <div>
-          <a href='https://alexpepper.net'>alexpepper.net</a>
-        </div>
-        <div>
-          <a href='https://github.com/alexanderpepper'>github.com/alexanderpepper</a>
-        </div>
-        <div>
-          <a href='https://www.codeschool.com/users/alexpepper'>codeschool.com/users/alexpepper</a>
-        </div>
-        <div>
-          <a href='http://itunes.com/alexanderpepper'>itunes.com/alexanderpepper</a>
-        </div>
-        <div>
-          <a href="http://itunes.com/brianwalker">itunes.com/brianwalker</a>
-        </div>
-        <div>
-          <a href="https://play.google.com/store/apps/developer?id=Brian+Browne+Walker">play.google.com/BrianBrowneWalker</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="technology">
-    <h2 class="left-side">Technology</h2>
-    <div class="right-side">
-      <div>
-        <div class="technology-column">
-          <h3 class="technology-header">Languages</h3>
-          <ul>
-            <li>Java</li>
-            <li>C#</li>
-            <li>Objective-C</li>
-            <li>Swift</li>
-            <li>SQL</li>
-            <li>PL/SQL</li>
-            <li>JavaScript</li>
-            <li>ES6</li>
-            <li>TypeScript</li>
-            <li>JSX</li>
-            <li>HTML5</li>
-            <li>Pug</li>
-            <li>CSS3</li>
-            <li>SASS</li>
-          </ul>
-        </div>
-        <div class="technology-column">
-          <h3 class="technology-header">Frameworks</h3>
-          <ul>
-            <li>Cocoa Touch</li>
-            <li>Android SDK</li>
-            <li>ReactNative</li>
-            <li>Node.js</li>
-            <li>ExpressJS</li>
-            <li>LoopBack</li>
-            <li>Spring/Hibernate</li>
-            <li>AngularJS</li>
-            <li>Angular Material</li>
-            <li>Ionic</li>
-            <li>VueJS</li>
-            <li>Vuetify</li>
-            <li>Bootstrap</li>
-            <li>FabricJS</li>
-            <li>Three.js</li>
-          </ul>
-        </div>
-        <div class="technology-column">
-          <h3 class="technology-header">Systems</h3>
-          <ul>
-            <li>MongoDB</li>
-            <li>Oracle Database</li>
-            <li>MySQL</li>
-            <li>Git</li>
-            <li>Linux</li>
-            <li>Apache Web Server</li>
-            <li>nginx</li>
-            <li>Tomcat</li>
-            <li>AWS S3</li>
-            <li>AWS Route53</li>
-            <li>DigitalOcean</li>
-            <li>Twilio</li>
-            <li>DialogFlow</li>
-            <li>LetsEncrypt</li>
-            <li>Gitlab</li>
-          </ul>
-        </div>
-        <div class="technology-column">
-          <h3 class="technology-header">Tools</h3>
-          <ul>
-            <li>WebStorm</li>
-            <li>IntelliJ</li>
-            <li>AppCode</li>
-            <li>Rider</li>
-            <li>Xcode</li>
-            <li>Android Studio</li>
-            <li>Affinity Designer</li>
-            <li>NPM</li>
-            <li>Bower</li>
-            <li>Gulp</li>
-            <li>Webpack</li>
-            <li>ESLint</li>
-            <li>PM2</li>
-            <li>Unity</li>
-            <li>Vuforia</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
   <div class="experience">
     <h2 class="left-side">Experience</h2>
     <div class="right-side">
@@ -130,7 +19,7 @@
         <h3 class="company">H-E-B Grocery, San Antonio, TX</h3>
         <div class="timespan">Apr 2018 – Present</div>
         <div class="description">
-          <div class="job-title">Senior Developer</div>
+          <div class="job-title">Staff Engineer</div>
         </div>
       </div>
     </div>
@@ -316,7 +205,7 @@
     margin-bottom: 16px;
   }
   .left-side {
-    margin: -7px 0 0;
+    margin: -4.5px 0 0;
     padding-right: 8px;
     text-align: right;
     text-transform: lowercase;

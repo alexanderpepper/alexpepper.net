@@ -54,10 +54,10 @@
 
 <dialog closedby="any" bind:this={dialog} aria-label="{app.name} screenshots">
   <div class="controls">
-    <strong>{app.name}</strong>
+    <strong>Screenshots</strong>
     <button aria-label="Close" onclick={() => dialog.close()}>
-      <svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30">
-        <path d="M5 5L25 25M25 5L5 25" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+      <svg class="close-icon" aria-hidden="true" viewBox="0 0 20 20">
+        <path d="M3 3L17 17M17 3L3 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
       </svg>
     </button>
   </div>
@@ -96,11 +96,21 @@
   .badges { display: grid; gap: 4px; width: min(200px,100%) }
   .badges img { width: 100%; display: block }
   .unavailable { opacity: .5; cursor: not-allowed }
-  dialog { background: #777; color: white; border: 0; padding: 0; width: min(560px,96vw); max-height: 95dvh; border-radius: 4px }
+  dialog {
+    --dialog-background: #f5f5f5; --dialog-foreground: #212121; --dialog-header: white;
+    background: var(--dialog-background); color: var(--dialog-foreground); border: 0; padding: 0;
+    width: min(560px,96vw); max-height: 95dvh; border-radius: 4px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(33, 33, 33, 0.2)
+  }
+  :global(.dark) dialog {
+    --dialog-background: #424242; --dialog-foreground: white; --dialog-header: #212121;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.25)
+  }
   dialog::backdrop { background: transparent }
   .controls button { width: 44px; height: 44px; padding: 0 }
+  .close-icon { width: 16px; height: 16px }
   .controls strong { font-size: 1.5rem; font-weight: 500 }
-  .controls { display: flex; align-items: center; justify-content: space-between; padding: 3px 12px; background: #212121 }
+  .controls { display: flex; align-items: center; justify-content: space-between; padding: 3px 12px; background: var(--dialog-header); color: var(--dialog-foreground) }
   .shot { width: 100%; height: calc(95dvh - 124px); object-fit: contain; display: block; margin: 12px auto }
   @media(max-width:699px) { .detail { grid-template-columns: 100% } }
   @media(max-width:599px) {

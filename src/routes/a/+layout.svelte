@@ -83,7 +83,8 @@
     display: flex; align-items: center; gap: 16px; padding: 12px 20px;
     font-size: 1.25rem; line-height: 1.3;
   }
-  dialog .home { font-size: 1.75rem; font-weight: 500; padding-block: 16px }
+  dialog a:focus-visible { outline: none }
+  dialog .home { font-size: 1.75rem; font-weight: 400; padding-block: 8px }
   dialog a :global(img) { flex: none; width: 1em; box-shadow: none }
   @media(prefers-reduced-motion:reduce) { .toolbar { transition: none } }
 </style>
