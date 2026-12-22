@@ -1,0 +1,50 @@
+:root {
+  font-family: Roboto, sans-serif;
+  color-scheme: light;
+  --paper: #fff;
+  --ink: #212121;
+  --muted: #616161;
+  --line: #ddd;
+  --accent: var(--ink);
+  color: var(--ink);
+  background: var(--paper);
+}
+:root.dark {
+  color-scheme: dark;
+  --paper: #121212;
+  --ink: #fff;
+  --muted: #bdbdbd;
+  --line: #424242;
+}
+* { box-sizing: border-box }
+body { width: min(1100px,90%); margin: auto; line-height: 1.5 }
+a { color: inherit; text-decoration: none }
+a:hover, nav .active { color: var(--accent) }
+button {
+  display: grid; place-items: center; border: 1px solid var(--line); border-radius: 2rem;
+  background: transparent; color: inherit; font: inherit; min-width: 42px; min-height: 42px; cursor: pointer;
+}
+button:hover { background: var(--line) }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px }
+header, nav, .brand { display: flex; align-items: center; justify-content: space-between }
+header { padding: 23px 0; border-bottom: 1px solid var(--line) }
+.brand { font-weight: 700; font-size: 1.24rem; letter-spacing: -.04em; gap: 12px }
+.brand span {
+  background: var(--accent); color: var(--paper); border-radius: 50%; width: 41px; height: 41px;
+  display: grid; place-content: center; letter-spacing: -.09em; padding: 0 3px 4px 0; font-size: 23px;
+}
+nav { gap: clamp(14px,3vw,36px); font-weight: 550 }
+nav .active { text-decoration: underline; text-underline-offset: 7px }
+main { margin: clamp(32px,5vw,62px) auto 72px; min-height: 64vh }
+h1 { font: 500 clamp(2rem,4vw,3rem)/1.2 Roboto,sans-serif; margin: 0 0 .55em }
+h2 { font-size: 1.5rem; font-weight: 500; line-height: 1.3; margin-top: 2em }
+article { max-width: 720px; margin: auto; overflow-wrap: anywhere }
+article a, .back { color: var(--accent); text-decoration: underline; text-underline-offset: 3px }
+@media(max-width: 510px) {
+  .brand { font-size: 1rem; gap: 7px }
+  .brand span { width: 32px; height: 32px; font-size: 18px }
+  nav { font-size: .88rem; gap: 12px }
+  header { padding: 16px 0 }
+}
+@media(max-width: 360px) { .brand span { display: none } }
+@media print { header { display: none } main { margin: 0 } }

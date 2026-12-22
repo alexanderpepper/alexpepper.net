@@ -1,38 +1,19 @@
-FROM node:18-alpine as base
-
-FROM base as dev
-WORKDIR /usr/src/app/api
-COPY package*.json /
-RUN npm install && npm install -g nodemon
-COPY .. /
-EXPOSE 3000
-ENV NODE_ENV=development
-CMD ["npm", "run", "start:dev"]
-
-FROM base as prod
-RUN mkdir -p /home/node/app/node_modules && \
-    mkdir -p /home/node/app/client/node_modules && \
-    mkdir -p /home/node/app/client/dist && \
-    mkdir -p /home/node/app/web-root && \
-    touch /home/node/app/client/dist/index.html && \
-    chown -R node:node /home/node/app
-
+FROM node:24-alpine AS dev
 WORKDIR /home/node/app
-COPY --chown=node:node package*.json ./
-RUN npm install
+COPY package*.json ./
+RUN npm ci
+COPY . .
+EXPOSE 3000 8080
+CMD ["npm","run","start:dev"]
 
-WORKDIR /home/node/app/client
-COPY --chown=node:node client/package*.json ./
-RUN npm install
-
-USER node
-WORKDIR /home/node/app
-COPY --chown=node:node . .
-
-WORKDIR /home/node/app/client
+FROM dev AS builder
 RUN npm run build
 
+FROM node:24-alpine AS prod
 WORKDIR /home/node/app
+ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000
+COPY --from=builder /home/node/app/build ./build
+COPY package.json ./
+USER node
 EXPOSE 3000
-ENV NODE_ENV=production
-CMD ["npm", "run", "start:prod"]
+CMD ["node","build/index.js"]

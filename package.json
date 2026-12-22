@@ -1,23 +1,26 @@
 {
   "name": "alexpepper.net",
-  "version": "1.0.0",
-  "description": "",
-  "main": "server.js",
-  "scripts": {
-    "start:dev": "nodemon .",
-    "start:prod": "node .",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "body-parser": "^2.0.0-beta.2",
-    "cors": "^2.8.5",
-    "express": "^5.0.0-beta.1",
-    "express-history-api-fallback": "^2.2.1",
-    "superagent": "^8.0.9"
-  },
+  "version": "2.0.0",
+  "type": "module",
+  "private": true,
   "devDependencies": {
-    "eslint-config-standard": "^16.0.3"
+    "@fontsource/roboto": "^5.3.1",
+    "@sveltejs/adapter-node": "^6.0.8",
+    "@sveltejs/kit": "^3.6.0",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "svelte": "^5.63.0",
+    "vite": "^8.4.5"
+  },
+  "engines": {
+    "node": ">=22.17"
+  },
+  "scripts": {
+    "start": "npm run start:dev",
+    "start:dev": "API_DEV=1 vite dev --port 3000 --strictPort",
+    "dev": "vite dev --port 8080 --strictPort",
+    "serve": "npm run dev",
+    "build": "vite build",
+    "start:prod": "node build/index.js",
+    "test": "npm run build && node --test"
   }
 }

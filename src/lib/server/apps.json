@@ -1,0 +1,280 @@
+[
+  {
+    "isActive": false,
+    "id": "musicwatch",
+    "name": "MusicWatch",
+    "iTunesId": "418194060",
+    "iTunesData": {
+      "artworkUrl512": "https://w.alexpepper.us/apps/musicwatch/musicwatch-icon.png",
+      "ipadScreenshotUrls": [
+        "https://w.alexpepper.us/apps/musicwatch/musicwatch-tablet-1.png",
+        "https://w.alexpepper.us/apps/musicwatch/musicwatch-tablet-2.png",
+        "https://w.alexpepper.us/apps/musicwatch/musicwatch-tablet-3.png",
+        "https://w.alexpepper.us/apps/musicwatch/musicwatch-tablet-4.png"
+      ],
+      "screenshotUrls": [
+        "https://w.alexpepper.us/apps/musicwatch/musicwatch-iphone-1.png",
+        "https://w.alexpepper.us/apps/musicwatch/musicwatch-iphone-2.png",
+        "https://w.alexpepper.us/apps/musicwatch/musicwatch-iphone-3.png",
+        "https://w.alexpepper.us/apps/musicwatch/musicwatch-iphone-4.png",
+        "https://w.alexpepper.us/apps/musicwatch/musicwatch-iphone-5.png"
+      ],
+      "description": "MusicWatch tracks new music releases from your favorite artists, so you don't have to. \n\nMusicWatch automatically detects the artists already in your library, and finds their latest releases. You can also use the Artists menu to add or remove artists. Then, pull to refresh any time to check for new releases. \n\nIt's simple, and it saves time. \n\nMusicWatch remembers your list of artists using iCloud, synchronizing it between your devices and restoring it after fresh installations.",
+      "releaseDate": "2011-02-15T21:09:55Z",
+      "currentVersionReleaseDate": "2014-12-29T18:54:16Z",
+      "trackViewUrl": "",
+      "fileSizeBytes": "2598912",
+      "version": "2.0.4"
+    }
+  },
+  {
+    "isActive": false,
+    "id": "bookwatch",
+    "name": "BookWatch",
+    "iTunesId": "433836067",
+    "iTunesData": {
+      "artworkUrl512": "https://w.alexpepper.us/apps/bookwatch/bookwatch-icon.png",
+      "ipadScreenshotUrls": [
+        "https://w.alexpepper.us/apps/bookwatch/bookwatch-tablet-1.png",
+        "https://w.alexpepper.us/apps/bookwatch/bookwatch-tablet-2.png",
+        "https://w.alexpepper.us/apps/bookwatch/bookwatch-tablet-3.png",
+        "https://w.alexpepper.us/apps/bookwatch/bookwatch-tablet-4.png"
+      ],
+      "screenshotUrls": [
+        "https://w.alexpepper.us/apps/bookwatch/bookwatch-phone-1.png",
+        "https://w.alexpepper.us/apps/bookwatch/bookwatch-phone-2.png",
+        "https://w.alexpepper.us/apps/bookwatch/bookwatch-phone-3.png",
+        "https://w.alexpepper.us/apps/bookwatch/bookwatch-phone-4.png",
+        "https://w.alexpepper.us/apps/bookwatch/bookwatch-phone-5.png"
+      ],
+      "description": "BookWatch tracks new book and audiobook releases from your favorite authors, so you don't have to.\n\nBookWatch automatically detects the authors already in your audiobook library, and finds their latest releases. You can also use the Authors menu to add or remove authors. Then, pull to refresh any time to check for new releases.",
+      "releaseDate": "2011-05-06T21:09:55Z",
+      "currentVersionReleaseDate": "2014-12-29T18:54:16Z",
+      "trackViewUrl": "",
+      "fileSizeBytes": "2598912",
+      "version": "2.0.4"
+    }
+  },
+  {
+    "isActive": false,
+    "id": "appwatch",
+    "name": "AppWatch",
+    "iTunesId": "483322926",
+    "iTunesData": {
+      "artworkUrl512": "https://w.alexpepper.us/apps/appwatch/appwatch-icon.png",
+      "ipadScreenshotUrls": [
+        "https://w.alexpepper.us/apps/appwatch/appwatch-tablet-1.png",
+        "https://w.alexpepper.us/apps/appwatch/appwatch-tablet-2.png",
+        "https://w.alexpepper.us/apps/appwatch/appwatch-tablet-3.png",
+        "https://w.alexpepper.us/apps/appwatch/appwatch-tablet-4.png"
+      ],
+      "screenshotUrls": [
+        "https://w.alexpepper.us/apps/appwatch/appwatch-iphone-1.png",
+        "https://w.alexpepper.us/apps/appwatch/appwatch-iphone-2.png",
+        "https://w.alexpepper.us/apps/appwatch/appwatch-iphone-3.png",
+        "https://w.alexpepper.us/apps/appwatch/appwatch-iphone-4.png",
+        "https://w.alexpepper.us/apps/appwatch/appwatch-iphone-5.png"
+      ],
+      "currentVersionReleaseDate": "2014-12-29T19:16:23Z",
+      "releaseNotes": "This app has been updated by Apple to display the Apple Watch app icon.\n\n2.0.2:\n• New simplified user interface\n• Add multiple publishers at once\n• Faster artwork downloading\n2.0.4:\n• Bugfixes",
+      "description": "AppWatch tracks new iOS and Mac app releases from your favorite publishers, so you don't have to.\n\nUse the Publishers menu to add or remove app publishers. Then, pull to refresh any time to check for new app releases. \n\nIt's simple, and it saves time. \n\nAppWatch remembers your list of publishers using iCloud, synchronizing it between your devices and restoring it after fresh installations.",
+      "releaseDate": "2011-12-08T02:50:43Z",
+      "trackViewUrl": "",
+      "fileSizeBytes": "2638848",
+      "version": "2.0.4"
+    }
+  },
+  {
+    "isActive": true,
+    "id": "all-flags",
+    "name": "All Flags",
+    "iTunesId": "791061374",
+    "iTunesData": {
+      "artworkUrl512": "https://is5-ssl.mzstatic.com/image/thumb/Purple20/v4/aa/fe/83/aafe83ba-0e81-3bea-11bd-92fb34afdf43/mzl.icziirup.png/512x512bb.jpg",
+      "screenshotUrls": [
+        "https://is5-ssl.mzstatic.com/image/thumb/Purple69/v4/b0/85/b0/b085b071-5a43-55af-5627-6241f95eaa66/pr_source.png/392x696bb.png",
+        "https://is5-ssl.mzstatic.com/image/thumb/Purple49/v4/ea/87/f5/ea87f5f4-9870-64f7-d53f-a9ce84da6501/pr_source.png/392x696bb.png",
+        "https://is3-ssl.mzstatic.com/image/thumb/Purple49/v4/0f/51/e9/0f51e96f-5b99-7c6e-c93e-83a66ee5c8d1/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple69/v4/27/39/57/273957c1-f189-f4dd-c27f-fb48000c7336/pr_source.png/392x696bb.png",
+        "https://is2-ssl.mzstatic.com/image/thumb/Purple69/v4/db/00/e5/db00e5ef-47e6-1f73-165a-468603392240/pr_source.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is2-ssl.mzstatic.com/image/thumb/Purple69/v4/66/61/fb/6661fb5a-09a4-95fd-085d-45f232db8b2e/pr_source.png/576x768bb.png",
+        "https://is3-ssl.mzstatic.com/image/thumb/Purple69/v4/5c/f3/d8/5cf3d828-4d1d-0c6f-8eda-96cb87d1569c/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple49/v4/6d/50/46/6d50465c-bcee-4c6d-dd9c-962092db62ac/pr_source.png/576x768bb.png",
+        "https://is2-ssl.mzstatic.com/image/thumb/Purple69/v4/4c/3e/c4/4c3ec478-765c-3b1e-fc11-444628d2b327/pr_source.png/576x768bb.png",
+        "https://is5-ssl.mzstatic.com/image/thumb/Purple69/v4/9f/c4/bb/9fc4bb79-6ab8-7be1-b9e8-9b37182d3b99/pr_source.png/576x768bb.png"
+      ],
+      "trackViewUrl": "https://apps.apple.com/us/app/all-flags/id791061374?uo=4",
+      "fileSizeBytes": "22642688",
+      "description": "All Flags is a fun and simple educational tool for the serious learner. \n\nQuickly browse, search, and view the details of world flags\n\nTest your knowledge by entering country names or tapping the correct country's flag to answer.",
+      "releaseDate": "2014-01-16T18:25:23Z",
+      "currentVersionReleaseDate": "2016-07-28T17:50:30Z",
+      "version": "1.2.1"
+    }
+  },
+  {
+    "isActive": true,
+    "id": "i-ching",
+    "name": "I Ching",
+    "iTunesId": "489725185",
+    "playStoreId": "com.brianbrownewalker.ic",
+    "iTunesData": {
+      "trackName": "I Ching Lite",
+      "description": "For years the #1 I Ching app in the world, and perhaps the most elegant, distilled version of the I Ching there is. \n\nFor centuries, the Book of Changes has been consulted for sage advice at life's turning points. When its wisdom is sought with sincerity and sensitivity, this ancient Chinese oracle will promote success and good fortune and impart balance and perspective to your life. Its lasting popularity lies in the profound lessons it teaches about how reliance on one's higher qualities leads to life's greatest rewards: well-being, understanding, and peace of mind.   \n\nNow available as an elegantly designed and easy to use iOS app, it is both highly accessible to new users and a revelation to those long familiar with the text. Throw your own coins, or let the app cast for you, and make the wisdom of the sages your own.\n\nThis lite version contains the I Ching consulting tool and complete odd-numbered passages.  Additional content and emailing feature is available through an In App Purchase.\n\nBrian Browne Walker is the author of celebrated contemporary translations of the I Ching, Tao te Ching, Hua hu Ching, and Art of War which are published by Harper and St. Martin's Press and translated into over a dozen languages around the world. His \"I Ching, or Book of Changes\", long beloved for its clarity and accessibility, has received five star reviews on Amazon consistently for over a decade.",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f3/1e/9c/f31e9c83-c643-0351-d654-57072b7f6730/c53c8c20-1f4b-4b22-8c14-9b21719bf454_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-10-10_at_11.41.18.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/57/1f/b0/571fb062-1f88-52b2-157f-33c2a455c07d/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/22/4e/ef/224eef45-fd68-8a74-9cfe-5b79057b88c8/0923c5e9-97d7-4be9-93fb-d83fdde11134_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-07-02_at_14.04.25.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/e7/5d/f5/e75df552-7187-1414-4953-bc8264ce4f0f/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/6c/5f/dc/6c5fdc9f-dbba-83ad-774e-0ffe864816a8/7367b53f-01e1-4740-bd1e-af778b2a354e_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-07-02_at_14.04.46.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/5d/fe/7f/5dfe7f10-b520-d019-d668-9dc74051d1d4/ea85bb07-5e64-4da7-a069-0f499ae8d314_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-07-02_at_14.04.33.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/50/5c/7d/505c7de4-b91b-8b00-b181-4f44fbaa7f11/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a7/d6/ff/a7d6ffa7-98e0-efca-c792-cb381c5e5b6a/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/83/ea/3b/83ea3b4f-3ee7-b63e-61ed-38956cbe69a1/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/65/3c/14/653c1475-6d7a-5158-639d-8b3e66f86d1b/pr_source.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a1/86/16/a1861648-80e4-5317-e51e-8f177df076b2/b0609d6e-56c1-4a2a-b9e2-536652fb761c_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_15.06.05.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/d8/9e/7c/d89e7cce-a940-6ca7-f476-fb829e3d8bd1/cf5d813b-022c-41eb-85c4-f73bc76d3322_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_14.40.10.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/77/73/8c/77738c12-f045-14e6-9202-4ed8993adc85/5523c604-aa1a-4677-a8b3-d4b94830db57_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_15.06.20.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/93/47/1c/93471c57-daf4-309b-9e39-ea7c5177f5b9/871ecf1f-3728-419b-ae36-52dcf06a8923_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_14.43.35.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/50/e2/b6/50e2b6dc-5d17-5555-4557-a063269789ff/0cede00d-e716-4988-a5ea-a1b9e757586a_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_14.44.19.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/dd/84/66/dd8466a6-9d40-88d6-2bd9-c4dc85b23032/35f731c6-c02c-4965-a758-68b9b0454eba_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_15.06.36.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/eb/03/e0/eb03e0ab-6b59-143d-42eb-d7a9ca2bbd73/248d948d-9b35-4efb-94e8-97d0b4220a96_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_14.46.18.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/d2/e4/06/d2e40679-9ced-72a8-3040-cd4081374b4e/ea8b23e3-7d6c-417c-b636-ea3a691ec6c0_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_15.22.47.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6e/7a/ac/6e7aac00-e930-056f-2d25-ca101bf80500/7cf2ec4b-9e60-459f-8e36-891b375e031f_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_14.53.44.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/dc/e6/aa/dce6aa02-1381-9638-43a8-1177fbba457e/931a88cb-439b-4e9f-86bd-089a8b44a24e_Simulator_Screenshot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2023-07-02_at_14.53.27.png/576x768bb.png"
+      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/67/9e/6d/679e6de6-2362-d5f7-0da4-73b9e5432d77/IconSilver-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "trackViewUrl": "https://apps.apple.com/us/app/i-ching-lite/id489725185?uo=4",
+      "version": "2.9",
+      "releaseDate": "2011-12-21T16:20:50Z",
+      "fileSizeBytes": "44010496",
+      "currentVersionReleaseDate": "2024-01-09T03:57:24Z"
+    }
+  },
+  {
+    "isActive": true,
+    "id": "tao-te-ching",
+    "name": "Tao Te Ching",
+    "iTunesId": "495870722",
+    "playStoreId": "com.brianbrownewalker.ttc",
+    "iTunesData": {
+      "trackName": "Tao te Ching Lite",
+      "description": "The Tao te Ching of Lao Tzu is among the wisest books ever written and one of the greatest gifts ever given to humankind. In the handful of pages that make up the Tao te Ching, there is an answer to each of life’s questions, a solution to every predicament, a balm for any wound. It is less a book than a living, breathing angel.\n\nThis lite version contains the complete odd-numbered passages. Additional content and emailing feature is available through an In App Purchase. \n\nBrian Browne Walker’s contemporary translations of Taoist classics have received high marks for their simplicity, clarity, and accessibility. This beautiful and functional app, which you can read in a linear fashion like a book or receive random readings from, and which allows you to email any selection to a friend with the click of a button, will be a beloved friend for years.",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f0/53/c9/f053c907-c11e-2c14-7197-7a1a0199be4c/mzl.izlgawpk.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/45/cc/50/45cc507b-2b90-146d-4088-62aa4477876f/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/8a/1c/f0/8a1cf051-c89e-7343-0c7d-61dcd759f942/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c1/8d/d6/c18dd62f-bdbf-fae3-0848-4aac7168487d/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/15/87/26/158726d2-26db-686e-efc0-77016e8a6b96/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/f7/1f/3f/f71f3f06-7038-dac0-8716-bed4f0968517/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/4a/5e/f3/4a5ef316-c03f-82d3-f37d-b0b569b27b33/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f4/ad/11/f4ad11c8-55b2-2ee3-7c78-4d0da9f3143a/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/69/ed/66/69ed66b4-8111-a223-cc32-8176c7a64fae/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/ca/80/ec/ca80ecec-a80b-a58f-5422-91fad4190ced/pr_source.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/08/4a/de/084adee4-0f8f-e667-8fae-14edecc47c6c/mzl.sumozxzf.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a6/89/22/a689229f-adc3-96a1-165c-07847119d4e3/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f0/cf/27/f0cf27f8-41bc-22df-cb47-5c26edcfb722/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b7/8e/d4/b78ed4bc-5ead-0d0e-7f95-8a47b5da7920/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/14/84/74/14847450-0d18-f3e9-7ca4-f9a8e06e4943/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f1/e0/37/f1e0379b-7aec-4884-8839-00eeb9bde9f5/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/eb/4d/62/eb4d624d-0add-4ad7-385a-00b7ea24eeae/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/dd/d9/d9/ddd9d952-e39b-01d6-cf83-9a6c6ad4c0b0/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/b9/e1/ba/b9e1ba40-38df-1354-65f3-bb3d382f1a2c/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/40/be/20/40be2053-7c41-f23e-bce2-b9a249114762/pr_source.png/576x768bb.png"
+      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/24/ac/8d/24ac8db4-9f0f-6ebb-dcbc-362ccaf85ab5/IconSilver-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "trackViewUrl": "https://apps.apple.com/us/app/tao-te-ching-lite/id495870722?uo=4",
+      "version": "2.9",
+      "releaseDate": "2012-04-24T05:42:55Z",
+      "fileSizeBytes": "22319104",
+      "currentVersionReleaseDate": "2024-01-09T03:56:30Z"
+    }
+  },
+  {
+    "isActive": true,
+    "id": "hua-hu-ching",
+    "name": "Hua Hu Ching",
+    "iTunesId": "495872036",
+    "playStoreId": "com.brianbrownewalker.hhc",
+    "iTunesData": {
+      "trackName": "Hua hu Ching Lite",
+      "description": "The Tao te Ching of Lao Tzu is among the most widely translated and cherished books in the world. Singular in its lucidity, revered across cultural boundaries for its timeless wisdom, it is believed among Westerners to be Lao Tzu’s only book.\n\nFew are aware that a collection of his oral teachings on the subject of attaining enlightenment and mastery were also recorded in a book called the Hua Hu Ching (pronounced “wha hoo jing”). The teachings of the Hua Hu Ching are of genuine power and consequence, a road map to the divine realm for ordinary human beings.\n\nThis beautiful and highly functional app brings Taoist wisdom into your heart and hand, and allows you to share selections with friends at the touch of a button.  \n\nThis lite version contains the complete odd-numbered passages. Additional content and emailing feature is available through an In App Purchase.",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/ea/02/81/ea028154-628e-e363-b6fc-ad12473886ab/9a161d0c-5885-4f81-bf63-969b138686ef_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-10-10_at_12.24.58.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/26/cd/ff/26cdff06-7f52-5970-57fe-6f47ccbee011/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/c7/80/c9/c780c9c3-1d2f-404f-b2e5-690408238105/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9c/9f/1d/9c9f1d39-aaa5-ca88-39d1-86fb7751d5d8/d471ec0f-eb99-4543-beb3-df917de47e2c_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-10-10_at_12.25.04.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/01/1f/a5/011fa5c8-65a0-c6e9-8de7-0b1731f030a1/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/52/b7/ec/52b7ec80-8db5-f199-9c8e-a81376febd77/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/02/95/5f/02955f60-ac94-0e36-25f2-c969f7d6b534/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/94/73/22/94732220-48eb-835b-c766-659594a18753/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/00/44/94/004494c0-dde3-b1fd-3cbe-d57f939c9ffb/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/61/da/95/61da959b-6156-3810-9019-8aa3ec59b03f/pr_source.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/e4/b8/ed/e4b8ed4f-ca6a-dae5-a261-8acefcb85294/4b729552-40c5-4d50-b936-c1aa115a509a_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2021-10-10_at_12.23.40.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ed/78/be/ed78bef2-681d-00e0-cca6-f01e2ed027b1/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/f2/5c/25/f25c250f-ef98-3e60-a910-28ef97158983/26a0354e-292f-44d4-8e10-4b50493fee77_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2021-10-10_at_12.24.38.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/07/db/c7/07dbc723-60e7-25e2-992c-627531640656/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/1b/ce/f1/1bcef1ce-a7e0-41a4-9b47-ce799fec50ac/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/7f/82/68/7f8268d8-32f1-f765-4ed1-57ebee1f9810/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/9b/01/9b/9b019b40-c97f-53af-a6da-bfeb97c27df1/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/aa/93/2a/aa932a99-cbf5-f9b2-5c7b-2bb2f19492c3/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/87/10/b1/8710b139-d9c4-d108-b41a-d1f25342fda0/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/46/0a/e6/460ae6df-3e99-8654-d01b-ffc2d45bc804/pr_source.png/576x768bb.png"
+      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/53/01/bd/5301bd1a-ad1f-4514-97b2-f77d10dad769/IconSilver-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "trackViewUrl": "https://apps.apple.com/us/app/hua-hu-ching-lite/id495872036?uo=4",
+      "version": "2.9",
+      "releaseDate": "2012-04-24T05:43:40Z",
+      "fileSizeBytes": "29923328",
+      "currentVersionReleaseDate": "2024-01-09T03:55:17Z"
+    }
+  },
+  {
+    "isActive": true,
+    "id": "art-of-war",
+    "name": "Art of War",
+    "iTunesId": "518548267",
+    "playStoreId": "com.brianbrownewalker.aow",
+    "iTunesData": {
+      "trackName": "The Art of War Lite",
+      "description": "This new rendition of “The Art of War” brings the clear, sure voice of Brian Browne Walker—long celebrated for his translations of the I Ching, Tao te Ching, and Hua hu Ching—to the world’s most time-honored teachings on leadership, strategy, and conflict. \n\nThe polished and refined new app puts this wisdom right at your fingertips. Read it like a regular book, receive random passages, or email any selection to a friend or colleague. Destined for regular and highly helpful use. \n\nThis lite version contains the complete odd-numbered  passages. Additional content and emailing feature is available through an In App Purchase.",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/27/8d/b4/278db4cf-7660-6485-c66f-da33b38da59a/19fa20c9-72a7-47bc-9e38-32d08eceed98_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-10-10_at_12.32.31.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/82/5f/4d/825f4db2-496f-e67c-e8ba-2826a24f333f/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a5/82/81/a582811a-f549-d1d7-2ef1-90aa855d9202/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9b/57/51/9b575132-df02-ab77-5eab-0241d267ceac/382561c1-6d3c-419e-93d5-3ea34647d0a6_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-10-10_at_12.32.23.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/bd/08/4d/bd084d1d-5b20-c098-9aec-fcc849c88fc5/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/72/23/00/722300fc-a059-ada5-1ec9-1cb2846d64ce/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/51/af/6c/51af6c67-ecad-d868-84a2-f78d2d882687/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/f4/43/d6/f443d658-c3b5-940b-1124-e77a0cd2faa4/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/08/6d/ce/086dceba-6ac5-8071-91f9-3dc1f2f7b4f8/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/58/b4/fd/58b4fd62-a0b6-3d36-70c9-f4c1c5f32d55/pr_source.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/52/8e/f9/528ef923-91d8-7762-89e7-5be09e90a281/f06fe341-4919-4a45-833b-9705bbb6da35_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2021-10-10_at_12.30.50.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/94/f7/af/94f7af2e-012f-0307-9ae8-8f89c656b7c5/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/e5/25/99/e525993a-4d6e-fb3f-d85b-ba3e2767b8c9/dd8e0cf0-e1da-4bcd-8fe2-3ee45ab91b6e_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2021-10-10_at_12.31.12.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/4d/59/fa/4d59fa3d-1ae8-ae3b-896c-51eb3f6cf7df/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/6d/a4/af/6da4af32-876b-d053-40d4-6194d081f016/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/55/20/05/55200585-1648-37fd-e29c-bacc3091c921/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/35/22/34/3522340c-4d6f-1c1d-4187-a9c9f32001a0/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/96/74/27/967427aa-7826-3606-866c-ecea02a40fb7/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/5b/9f/7c/5b9f7c7a-4b44-39a4-416b-cfb9626d3f66/pr_source.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/1b/1d/91/1b1d9100-39da-dba1-d7c4-cd8aa09b84c9/pr_source.png/576x768bb.png"
+      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/1b/65/07/1b650738-7733-602f-b6ab-4a5b943a819a/IconSilver-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "trackViewUrl": "https://apps.apple.com/us/app/the-art-of-war-lite/id518548267?uo=4",
+      "version": "2.9",
+      "releaseDate": "2012-04-24T05:44:18Z",
+      "fileSizeBytes": "25247744",
+      "currentVersionReleaseDate": "2024-01-09T03:56:35Z"
+    }
+  }
+]

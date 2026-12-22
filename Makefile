@@ -1,41 +1,34 @@
-COMPOSE_DOCKER_CLI_BUILD=1
-DOCKER_BUILDKIT=1
+PROD = docker compose -f docker-compose.prod.yaml
 
-# local commands
+.PHONY: clean install build api ui dev deploy stop destroy test
 
 clean:
-	rm -rf node_modules
-	rm -rf client/node_modules
+	rm -rf node_modules build .svelte-kit .svelte-kit-api
 
 install:
-	npm install
-	(cd client && npm install)
-	npm install -g nodemon
+	npm ci
 
 build:
 	docker compose build --no-cache
 
 api:
-	npm run start
+	npm run start:dev
 
 ui:
-	(cd client && npm run serve)
+	npm run dev
 
 dev:
 	docker compose up
 
-# deployment commands
+test:
+	npm test
 
 deploy:
-	docker compose -f docker-compose.prod.yaml build --no-cache
-	docker compose -f docker-compose.prod.yaml up -d
+	$(PROD) build --no-cache
+	$(PROD) up -d --force-recreate
 
 stop:
-	docker compose -f docker-compose.prod.yaml down
+	$(PROD) down
 
 destroy:
-	docker compose down --remove-orphans --volumes
-	docker volume rm alexpeppernet_certbot-etc
-	docker volume rm alexpeppernet_certbot-var
-	docker volume rm alexpeppernet_dhparam
-	docker volume rm alexpeppernet_web-root
+	$(PROD) down --remove-orphans --volumes

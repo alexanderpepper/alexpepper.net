@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      let dark = matchMedia('(prefers-color-scheme: dark)').matches
+      try { if (localStorage.dark !== undefined) dark = localStorage.dark === 'true' } catch {}
+      document.documentElement.classList.toggle('dark', dark)
+    </script>
+    %sveltekit.head%
+  </head>
+  <body><div style="display:contents">%sveltekit.body%</div></body>
+</html>

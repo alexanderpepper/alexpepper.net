@@ -1,32 +1,26 @@
-version: '3.8'
+x-dev: &dev
+  build:
+    context: .
+    dockerfile: app/Dockerfile
+    target: dev
+  environment:
+    NODE_ENV: development
+    CHOKIDAR_USEPOLLING: 'true'
+  volumes:
+    - ./src:/home/node/app/src
+    - ./static:/home/node/app/static
+    - ./vite.config.js:/home/node/app/vite.config.js
+
 services:
   api:
+    <<: *dev
     container_name: api
-    command: npm run start:dev
-    build:
-      target: dev
-      context: .
-      dockerfile: app/Dockerfile
+    command: npm run start:dev -- --host 0.0.0.0
     ports:
       - "3000:3000"
-      - "9229:9229"
-    volumes:
-      - .:/usr/src/app/api
-      - /usr/src/app/api/node_modules
-    environment:
-      DEBUG: nodejs-docker-express:*
-      NODE_ENV: development
-      DB_HOST: host.docker.internal
   ui:
-    build:
-      target: dev
-      context: .
-      dockerfile: client/Dockerfile
+    <<: *dev
+    container_name: ui
+    command: npm run dev -- --host 0.0.0.0
     ports:
       - "8080:8080"
-    container_name: ui
-    volumes:
-      - ./client:/usr/src/app/ui
-      - /usr/src/app/ui/node_modules
-    environment:
-      - CHOKIDAR_USEPOLLING=true

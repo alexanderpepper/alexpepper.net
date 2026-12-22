@@ -1,8 +1,6 @@
-#!/bin/bash
-
-COMPOSE="/usr/bin/docker compose --ansi never -f docker-compose.prod.yaml"
-DOCKER="/usr/bin/docker"
-
+#!/usr/bin/env bash
+set -eu
 cd /home/alex/alexpepper.net/
-$COMPOSE run certbot renew && $COMPOSE kill -s SIGHUP webserver
-$DOCKER system prune -af
+compose=(/usr/bin/docker compose --ansi never -f docker-compose.prod.yaml)
+"${compose[@]}" run --rm certbot renew "$@"
+"${compose[@]}" kill -s SIGHUP webserver
